@@ -1,0 +1,7 @@
+Simple Paging:
+	-Logical address space is contiguous 
+	- 0 - (max address -1)
+Physical address can be non-contiguous
+
+Page number (p) - used as an index into a page table which obnains base address of each page in physical memory	
+Page table (Page num): Maps to address of the page number (p)
