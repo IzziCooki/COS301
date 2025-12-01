@@ -1,0 +1,30 @@
+Semaphores Vs Mutex and Lock
+
+Lock: Only one thread can enter CS at a time, only one thread can enter at a time.
+Mutex: Same as lock but can used used over multiple processes
+Semaphores: Same as Mutex but can have x amount of threads in the CS
+
+Semaphores:
+
+Wait():
+	-Decrease semaphore value
+	-If value is negative, process is blocked until available
+	-Called at beggining of thread
+Signal():
+	-Increases the semaphore value
+	-If there are waiting processes, one of them gets unblocked
+	-Called at end of thread
+
+
+
+Example Use of Semaphore:
+
+wait(Semaphore S){
+	while(S==0);
+	S = S - 1;
+}
+<Critical Section>
+
+signal(Semaphore S){
+	S = S + 1;
+{
